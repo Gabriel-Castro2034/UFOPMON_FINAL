@@ -1213,7 +1213,7 @@ MonoBehaviour:
   - {fileID: 426945778}
   - {fileID: 861022973}
   timerText: {fileID: 133171167}
-  tempoLimitePorPergunta: 10
+  tempoLimitePorPergunta: 20
 --- !u!114 &183722951
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -18,14 +18,14 @@ MonoBehaviour:
   danoAoAcertar: 35
   danoAoErrar: 25
   perguntas:
-  - enunciado: "Por que as transforma\xE7\xF5es geom\xE9tricas 2D utilizam coordenadas homog\xEAneas?"
+  - enunciado: "Qual sistema de cores \xE9 aditivo e usado em monitores?"
     alternativas:
-    - "Para que a transla\xE7\xE3o tamb\xE9m possa ser representada por multiplica\xE7\xE3o de matrizes, assim como a escala e a rota\xE7\xE3o."
-    - "Para permitir que o n\xFAmero de v\xE9rtices e arestas do objeto seja alterado dinamicamente."
-    - "Para evitar o uso de matrizes na composi\xE7\xE3o de transforma\xE7\xF5es geom\xE9tricas."
-    - Para converter automaticamente coordenadas 2D do mundo em pixels da tela.
-    indiceCorreto: 0
-    dicaComputador: "Sem esse recurso, a transla\xE7\xE3o \xE9 uma soma de vetores, enquanto escala e rota\xE7\xE3o s\xE3o multiplica\xE7\xF5es."
+    - CMY
+    - CMYK
+    - RGB
+    - HSV
+    indiceCorreto: 2
+    dicaComputador: "Combina as tr\xEAs cores primarias."
   - enunciado: "Qual curva possui controle local, fazendo com que a altera\xE7\xE3o de um ponto de controle afete apenas os segmentos vizinhos?"
     alternativas:
     - "Curva de B\xE9zier"
