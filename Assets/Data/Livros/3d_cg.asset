@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ef0fef51e7f4774e87522ad923a616d, type: 3}
+  m_Name: 3d_cg
+  m_EditorClassIdentifier: Assembly-CSharp::LivroData
+  nomeLivro: 3D Computer Graphics
+  spriteBatalha: {fileID: -1348821164, guid: f1d2d82ff7c4f34409408eaa4ce7c207, type: 3}
+  hpMaximo: 100
+  efeitoPassivo: 2
+  descricaoPassiva: "+50 de HP m\xE1ximo, -30% de dano sofrido e +1 carga extra do computador."

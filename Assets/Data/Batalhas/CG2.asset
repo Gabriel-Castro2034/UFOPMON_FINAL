@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a657eed30b49b3245a69b4e0c39f1df6, type: 3}
+  m_Name: CG2
+  m_EditorClassIdentifier: Assembly-CSharp::BatalhaData
+  nomeOponente: "Jos\xE9 "
+  spriteBatalha: {fileID: 4646980451829316225, guid: af676aafa544216498bb72529045d0b7, type: 3}
+  hpMaximo: 100
+  danoAoAcertar: 35
+  danoAoErrar: 25
+  perguntas:
+  - enunciado: "Por que as transforma\xE7\xF5es geom\xE9tricas 2D utilizam coordenadas homog\xEAneas?"
+    alternativas:
+    - "Para que a transla\xE7\xE3o tamb\xE9m possa ser representada por multiplica\xE7\xE3o de matrizes, assim como a escala e a rota\xE7\xE3o."
+    - "Para permitir que o n\xFAmero de v\xE9rtices e arestas do objeto seja alterado dinamicamente."
+    - "Para evitar o uso de matrizes na composi\xE7\xE3o de transforma\xE7\xF5es geom\xE9tricas."
+    - Para converter automaticamente coordenadas 2D do mundo em pixels da tela.
+    indiceCorreto: 0
+    dicaComputador: "Sem esse recurso, a transla\xE7\xE3o \xE9 uma soma de vetores, enquanto escala e rota\xE7\xE3o s\xE3o multiplica\xE7\xF5es."
+  - enunciado: "Qual curva possui controle local, fazendo com que a altera\xE7\xE3o de um ponto de controle afete apenas os segmentos vizinhos?"
+    alternativas:
+    - "Curva de B\xE9zier"
+    - B-Spline
+    - "Polin\xF4mio de Lagrange"
+    - Curva de Hermite
+    indiceCorreto: 1
+    dicaComputador: "Na outra op\xE7\xE3o, mover um \xFAnico ponto de controle modifica a curva inteira."
+  - enunciado: "Qual algoritmo de recorte de linhas permite utilizar janelas n\xE3o retangulares?"
+    alternativas:
+    - Cohen-Sutherland
+    - Cyrus-Beck
+    - "Solu\xE7\xE3o de Equa\xE7\xF5es Simult\xE2neas"
+    - Algoritmo de Bresenham
+    indiceCorreto: 1
+    dicaComputador: "Um deles divide o espa\xE7o em 9 regi\xF5es com c\xF3digos de 4 bits apenas para janelas retangulares; o outro usa vetores normais \xE0s bordas."
+  - enunciado: "No mapeamento Window\u2013Viewport, o que ocorre na tela ao definir uma window menor para uma viewport de tamanho fixo?"
+    alternativas:
+    - "Efeito de *zoom in* (aproxima\xE7\xE3o)"
+    - Efeito de *zoom out* (afastamento)
+    - Efeito de *panning* (deslocamento lateral)
+    - "Remo\xE7\xE3o autom\xE1tica de superf\xEDcies ocultas"
+    indiceCorreto: 0
+    dicaComputador: "Pense que voc\xEA est\xE1 capturando uma \xE1rea menor do mundo virtual e exibindo-a no mesmo espa\xE7o da tela."
+  - enunciado: "Qual algoritmo de rasteriza\xE7\xE3o de linhas utiliza apenas soma e subtra\xE7\xE3o de n\xFAmeros inteiros?"
+    alternativas:
+    - Algoritmo DDA (Digital Differential Analyzer)
+    - Algoritmo de Bresenham
+    - Algoritmo de Cohen-Sutherland
+    - Algoritmo Scan-line
+    indiceCorreto: 1
+    dicaComputador: "O algoritmo correto evita ponto flutuante e arredondamentos usando a posi\xE7\xE3o da reta em rela\xE7\xE3o ao ponto m\xE9dio entre dois pixels candidatos."

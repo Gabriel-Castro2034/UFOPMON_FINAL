@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a657eed30b49b3245a69b4e0c39f1df6, type: 3}
+  m_Name: CG1
+  m_EditorClassIdentifier: Assembly-CSharp::BatalhaData
+  nomeOponente: Cleiton
+  spriteBatalha: {fileID: -5273037691765741372, guid: ac49a5507e605ea499a14d0f639a2583, type: 3}
+  hpMaximo: 100
+  danoAoAcertar: 35
+  danoAoErrar: 25
+  perguntas:
+  - enunciado: "Qual sistema desenvolvido por Ivan Sutherland em 1962 introduziu conceitos como rubberbanding e interface WIMP, sendo considerado a base da Computa\xE7\xE3o Gr\xE1fica interativa moderna?"
+    alternativas:
+    - Whirlwind I
+    - Sketchpad
+    - DAC-1
+    - SAGE
+    indiceCorreto: 1
+    dicaComputador: "Talvez voc\xEA saiba a palavra rascunho em ingl\xEAs..."
+  - enunciado: "Na distin\xE7\xE3o entre as \xE1reas visuais da computa\xE7\xE3o, qual delas tem como objetivo realizar o tratamento de uma imagem existente (como melhoria de contraste ou acentua\xE7\xE3o de caracter\xEDsticas), gerando outra imagem como resultado?"
+    alternativas:
+    - "S\xEDntese de Imagens"
+    - "Vis\xE3o Computacional"
+    - Processamento de Imagens
+    - "Modelagem Geom\xE9trica"
+    indiceCorreto: 2
+    dicaComputador: "Observe o ponto de partida e o resultado: nessa \xE1rea, voc\xEA j\xE1 come\xE7a com uma imagem pronta e termina com outra imagem modificada, sem gerar um modelo geom\xE9trico nem partir de um."
+  - enunciado: "Matematicamente, uma imagem pode ser representada como uma fun\xE7\xE3o f(x, y), em que x e y s\xE3o coordenadas espaciais e f representa a intensidade de cor ou n\xEDvel de cinza. Quando essa imagem \xE9 chamada de imagem digital?"
+    alternativas:
+    - "Apenas quando \xE9 exibida em um monitor CRT ou LCD."
+    - "Quando \xE9 gerada exclusivamente a partir de equa\xE7\xF5es matem\xE1ticas cont\xEDnuas."
+    - "Quando os valores que x, y e f(x, y) podem assumir s\xE3o finitos."
+    - "Apenas quando possui resolu\xE7\xE3o igual ou superior a 256\xD7256 pontos."
+    indiceCorreto: 2
+    dicaComputador: "O segredo est\xE1 na discretiza\xE7\xE3o: para ser considerada digital, tanto as coordenadas espaciais quanto os n\xEDveis de intensidade da fun\xE7\xE3o n\xE3o podem assumir valores cont\xEDnuos."
+  - enunciado: "Como \xE9 denominado o processo de convers\xE3o entre uma representa\xE7\xE3o vetorial (primitivas geom\xE9tricas como pontos, retas e pol\xEDgonos) e uma representa\xE7\xE3o matricial, escolhendo quais pixels devem ser pintados na tela?"
+    alternativas:
+    - "Rasteriza\xE7\xE3o"
+    - "Vetoriza\xE7\xE3o"
+    - Mapeamento
+    - "Quantiza\xE7\xE3o"
+    indiceCorreto: 0
+    dicaComputador: "O nome desse processo vem do termo em ingl\xEAs usado para a grade ou matriz de pixels (raster) que forma a imagem na tela."
+  - enunciado: "Em rela\xE7\xE3o aos dispositivos gr\xE1ficos, qual das alternativas apresenta, respectivamente, um exemplo de dispositivo matricial e um exemplo de dispositivo vetorial de sa\xEDda?"
+    alternativas:
+    - Plotter e Monitor
+    - Monitor e Plotter
+    - Mouse e Scanner
+    - Impressora e Scanner
+    indiceCorreto: 1
+    dicaComputador: "Preste aten\xE7\xE3o \xE0 ordem pedida (respectivamente): o primeiro dispositivo exibe a imagem em uma grade de pixels na tela, enquanto o segundo \xE9 um dispositivo de sa\xEDda que trabalha com vetores."
